@@ -1,0 +1,10 @@
+{
+  "dataset": "CAVE",
+  "protocol": "deterministic_20_12_scene_split",
+  "train_scenes": ["balloons","beads","cd","chart_and_stuffed_toy","clay","cloth","egyptian_statue","face","fake_and_real_beers","fake_and_real_food","fake_and_real_lemon_slices","fake_and_real_lemons","fake_and_real_peppers","fake_and_real_strawberries","fake_and_real_sushi","fake_and_real_tomatoes"],
+  "validation_scenes": ["feathers","flowers","glass_tiles","hairs"],
+  "test_scenes": ["jelly_beans","oil_painting","paints","photo_and_face","pompoms","real_and_fake_apples","real_and_fake_peppers","sponges","stuffed_toys","superballs","thread_spools","watercolors"],
+  "train": {"patch": [64, 64], "stride": [32, 32]},
+  "validation": {"unit": "nonoverlap_patch", "source_size": [512, 512], "patch": [128, 128], "stride": [128, 128], "patches_per_scene": 16},
+  "test": {"unit": "nonoverlap_patch", "source_size": [512, 512], "patch": [128, 128], "stride": [128, 128], "patches_per_scene": 16}
+}
